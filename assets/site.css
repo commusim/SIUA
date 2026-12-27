@@ -238,3 +238,4 @@ section.vx-sec{scroll-margin-top:92px}
 @media(max-width:760px){section.vx-sec,section{scroll-margin-top:112px}}
 .vx-fig img{width:100%;height:auto}
 .topbar nav a.current{color:var(--cyan)}
+.bib-placeholder{color:var(--muted);font-size:.9rem;line-height:1.7;background:var(--bg2);border:1px dashed var(--border);border-radius:12px;padding:14px 16px}
