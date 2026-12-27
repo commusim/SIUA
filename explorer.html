@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIU2A — Sample explorer | Wenzhe Li</title>
+<meta name="description" content="SIU2A evaluates whether a model can detect a deliberate error in a scientific figure and repair it: 1,615 annotated samples, 11 diagnostic models and 9 image-editing models.">
+<link rel="canonical" href="https://commusim.github.io/SIUA/explorer.html">
+<link rel="alternate" hreflang="en" href="https://commusim.github.io/SIUA/explorer.html">
+<link rel="alternate" hreflang="zh-CN" href="https://commusim.github.io/SIUA/zh/explorer.html">
+<link rel="alternate" hreflang="x-default" href="https://commusim.github.io/SIUA/explorer.html">
+<meta property="og:title" content="SIU2A — Sample explorer | Wenzhe Li">
+<meta property="og:description" content="SIU2A evaluates whether a model can detect a deliberate error in a scientific figure and repair it: 1,615 annotated samples, 11 diagnostic models and 9 image-editing models.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://commusim.github.io/SIUA/explorer.html">
+<meta property="og:image" content="https://commusim.github.io/SIUA/figs/fig1_motivation.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2322d3ee'/%3E%3Cstop offset='1' stop-color='%23a78bfa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='%230b0f1a'/%3E%3Ctext x='50' y='62' font-size='40' font-family='Georgia' text-anchor='middle' fill='url(%23g)'%3EWL%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script>
+window.STATIC_LANG='en';window.REPO_SEG='/SIUA';window.LANG_KEY='siu2a-lang';
+(function(){try{
+  if(location.protocol!=='http:'&&location.protocol!=='https:')return;
+  var q=new URLSearchParams(location.search).get('lang');
+  var mine=null,parent=null;
+  try{mine=localStorage.getItem(window.LANG_KEY)}catch(e){}
+  try{parent=localStorage.getItem('hp-lang')}catch(e){}
+  var want=q||mine||parent;
+  if(!want||want===window.STATIC_LANG)return;
+  var raw=location.pathname,hasIndex=/index\.html$/.test(raw);
+  var p=raw.replace(/index\.html$/,'');
+  var rest=p.slice(window.REPO_SEG.length);
+  var isZh=/^\/zh(\/|$)/.test(rest);
+  if((want==='zh')===isZh)return;
+  var t=window.REPO_SEG+(want==='zh'?'/zh':'')+rest.replace(/^\/zh/,'');
+  if(hasIndex)t+='index.html';
+  location.replace(t+(location.hash||''));
+}catch(e){}})();
+</script>
+<link rel="stylesheet" href="assets/viewer/viewer.css">
+<script defer src="assets/viewer/common.js"></script>
+<script defer src="assets/viewer/siu2a.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ScholarlyArticle", "name": "Towards Characterizing Scientific Image Utility and Upgradability", "headline": "Towards Characterizing Scientific Image Utility and Upgradability", "author": [{"@type": "Person", "name": "Wenzhe Li"}, {"@type": "Person", "name": "Qihang Yan"}, {"@type": "Person", "name": "Liang Chen"}, {"@type": "Person", "name": "Junying Wang"}, {"@type": "Person", "name": "Yijing Guo"}, {"@type": "Person", "name": "Farong Wen"}, {"@type": "Person", "name": "Chunyi Li"}, {"@type": "Person", "name": "Zicheng Zhang"}, {"@type": "Person", "name": "Guangtao Zhai"}], "url": "https://commusim.github.io/SIUA/", "inLanguage": ["en", "zh"]}, {"@type": "Dataset", "name": "SIU2A — Towards Characterizing Scientific Image Utility and Upgradability", "description": "SIU2A evaluates whether a model can detect a deliberate error in a scientific figure and repair it: 1,615 annotated samples, 11 diagnostic models and 9 image-editing models.", "url": "https://commusim.github.io/SIUA/", "sameAs": ["https://arxiv.org/abs/2606.03401", "https://github.com/commusim/SIUA-Eval", "https://huggingface.co/datasets/commusim-hf/SIUA", "https://huggingface.co/datasets/commusim-hf/SIUA-Results"], "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"}]}</script>
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="https://commusim.github.io/">SIU<sup>2</sup>A <span>· Wenzhe Li</span></a>
+  <nav><a href="index.html#insight" class="hide-sm">Insight</a><a href="index.html#benchmark" class="hide-sm">Benchmark</a><a href="index.html#leaderboard">Leaderboard</a><span class="current">Explorer</span><a href="index.html#bibtex">BibTeX</a></nav>
+  <a class="lang-switch" href="zh/explorer.html" aria-label="Switch language"
+     onclick="try{localStorage.setItem('siu2a-lang','zh');if(location.hash)this.href+=location.hash}catch(e){}">
+    <span class="ls-opt ls-en">EN</span><span class="ls-opt ls-zh">中文</span><span class="ls-knob"></span>
+  </a>
+</div></header>
+<main class="wrap">
+  <section class="hero compact" id="top"><img class="mark-img" src="assets/logos/siua_emblem.png" alt="SIU2A"><h1>SIU<sup>2</sup>A</h1><p class="subtitle">Sample explorer</p><p class="crumb"><a href="index.html">← Back to the project page</a></p></section>
+  <section id="explorer" class="vx-sec">
+  <h2>Sample explorer</h2>
+  <p class="vx-lead">Every sample: the corrupted figure next to the original, the expert annotation, what each diagnostic model wrote with its judge score, and the figures restored by each editing model. Filter by operation, difficulty, domain, model or outcome; the link of an open sample can be shared.</p>
+<div id="siua-explorer" data-base="data/" data-thumbs="thumbs/"></div>
+<noscript><p class="vx-note">The sample explorer needs JavaScript. Every file is also available on Hugging Face.</p></noscript>
+</section>
+<section id="data" class="vx-sec">
+  <p class="vx-eyebrow">07 · Data</p>
+  <h2>Data and scope</h2>
+  <p class="vx-lead">Sources, protocol and known gaps.</p>
+<div class="vx-data"><div class="vx-block"><h4>What is released</h4><div class="vx-text">The benchmark repository holds the original figures, the corrupted figures and one metadata.json per figure with the expert annotation. The results repository holds the per-sample outputs and judge scores of 11 diagnostic models and 9 editing models, plus 6,618 restored figures. This page reads both repositories; images are served from the Hugging Face CDN and are not copied here.</div></div><div class="vx-block"><h4>Counts to keep in mind</h4><div class="vx-text">The benchmark release summary lists 1,620 kept samples, while 1,615 samples carry an annotation and a result record (526 source figures; 399 advanced and 1,216 simple). Upgradability is evaluated on the Advanced subset only. A few runs are incomplete: OmniGen2 under predicted instructions covers 71 samples, and the raw generations of Kimi-K2.5 cover 1,170 samples. Two source figures have no original image file in the repository.</div></div></div>
+</section>
+
+  
+</main>
+<footer><div class="wrap">
+  <div class="logos"><img class="" src="assets/logos/siua_emblem.png" alt="SIU2A"></div>
+  <div class="row"><a href="https://commusim.github.io/">← Wenzhe Li</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a></div>
+  <div class="mono">static site · github pages · no tracking</div>
+</div></footer>
+<script>
+(function(){var b=document.getElementById('copybib');if(!b)return;b.addEventListener('click',function(){
+  var t=document.getElementById('bib').textContent;
+  if(navigator.clipboard){navigator.clipboard.writeText(t);}
+  b.textContent='Copied';setTimeout(function(){b.textContent='Copy';},1400);});})();
+</script>
+</body>
+</html>
