@@ -173,6 +173,8 @@ html[data-lang="zh"] .vx-seg button.on{color:#fff}
 
 /* comparison stage: side by side / drag divider / pixel difference */
 .vx-imgbar .vx-spacer{flex:1}
+.vx-cmp .vx-imgbar{container-type:inline-size}
+@container (max-width:760px){.vx-cmp .vx-compare-hint{flex:1 1 100%;order:3}}
 .vx-stage{margin-top:8px}
 .vx-slide-wrap{background:#fff;border-radius:10px;padding:8px}
 .vx-slide{position:relative;width:100%;min-height:200px;margin:0 auto;cursor:ew-resize;touch-action:pan-y;

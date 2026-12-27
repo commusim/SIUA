@@ -258,6 +258,9 @@
       diff: ["Red marks where the corrupted figure was edited; dashed boxes outline each edited region.",
              "红色标出错误图被改动的位置，虚线框圈出每一处改动。"]
     };
+    if (o.hints) {
+      Object.keys(o.hints).forEach(function (k) { if (HINTS[k]) HINTS[k] = o.hints[k]; });
+    }
     var MODES = [["side", ["Side by side", "并排"]], ["slide", ["Drag to compare", "拖动对比"]],
       ["diff", ["Difference", "差异"]]];
     var hint = VX.h("span", { class: "vx-compare-hint" });
