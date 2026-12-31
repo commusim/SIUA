@@ -4,6 +4,8 @@ Project page for **SIU2A** — Towards Characterizing Scientific Image Utility a
 
 Static site for GitHub Pages. Published at https://commusim.github.io/SIUA/ (Chinese: /zh/).
 
+[Paper](https://arxiv.org/abs/2606.03401) · [Code](https://github.com/commusim/SIUA-Eval) · [Dataset](https://huggingface.co/datasets/commusim-hf/SIUA) · [Results](https://huggingface.co/datasets/commusim-hf/SIUA-Results)
+
 | Path | Content |
 |---|---|
 | `index.html`, `zh/index.html` | The project page in English and Chinese |
